@@ -4,8 +4,6 @@
 
 <p align="center">
   <a href="https://github.com/paiml/profesor/actions"><img src="https://github.com/paiml/profesor/workflows/CI/badge.svg" alt="CI Status"></a>
-  <a href="https://crates.io/crates/profesor"><img src="https://img.shields.io/crates/v/profesor.svg" alt="Crates.io"></a>
-  <a href="https://docs.rs/profesor"><img src="https://docs.rs/profesor/badge.svg" alt="Documentation"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License"></a>
 </p>
 
@@ -196,7 +194,6 @@ void physics_step(PhysicsHandle handle);
 ## Documentation
 
 - [The Profesor Book](book/) - Comprehensive TDD documentation
-- [API Reference](https://docs.rs/profesor) - Rust API documentation
 - [Examples](crates/profesor/examples/) - Runnable code examples
 
 ## Testing
